@@ -1,0 +1,5 @@
+{"model":"claude-sonnet-5-5","max_tokens":256,"stream":true,
+ "tools":[{"name":"get_order","description":"Looks up an order",
+  "input_schema":{"type":"object","properties":{"order_id":{"type":"string"}},
+  "required":["order_id"]}}],
+ "messages":[{"role":"user","content":"Where is my order A-1042?"}]}

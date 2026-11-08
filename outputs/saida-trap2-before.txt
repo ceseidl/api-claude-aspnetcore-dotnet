@@ -1,0 +1,3 @@
+client hangs up after 3 events
+model deltas generated: 27 of 27
+model streams cancelled: 0

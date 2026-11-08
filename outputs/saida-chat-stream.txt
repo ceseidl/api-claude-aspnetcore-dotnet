@@ -1,0 +1,4 @@
++0.5 s  token  Streaming
++0.6 s  token  sends
+...
+events: 27 | first: 0.5 s | last: 4.6 s

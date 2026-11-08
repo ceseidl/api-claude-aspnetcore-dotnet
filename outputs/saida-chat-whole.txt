@@ -1,0 +1,2 @@
++4.9 s  whole answer
+{"answer":"Streaming sends the answer in small pieces while the model is still writing it, so the user sees the first words after a fraction of a second."}

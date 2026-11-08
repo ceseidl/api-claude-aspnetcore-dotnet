@@ -1,0 +1,3 @@
+tool keeps failing (order X-9999)
+model calls: 5
+last event: error - stopped after 5 tool rounds

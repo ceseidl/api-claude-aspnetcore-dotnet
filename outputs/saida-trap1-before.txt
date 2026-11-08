@@ -1,0 +1,2 @@
+GET /chat/stream
+events: 27 | first: 4.9 s | last: 4.9 s
